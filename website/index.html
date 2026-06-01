@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraDB | The Embedded Vector Database</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mesh-bg"></div>
+    <nav>
+        <div class="logo">AuraDB<span>.</span></div>
+        <div class="links">
+            <a href="https://github.com/peter14l/auradb" class="btn outline">View on GitHub</a>
+        </div>
+    </nav>
+    <header>
+        <div class="badge">v0.1.0 Released</div>
+        <h1>The SQLite of<br><span class="gradient">Vector Databases.</span></h1>
+        <p>A zero-configuration, fully embedded vector search engine written in Rust. Stop paying cloud providers for AI memory. Run billions of vectors on your local disk with O(log N) HNSW graph search.</p>
+        <div class="actions">
+            <a href="https://github.com/peter14l/auradb" class="btn primary">Start Building Free</a>
+            <code>cargo add auradb</code>
+        </div>
+    </header>
+    <section class="features">
+        <div class="card">
+            <h3>⚡ HNSW Graph Search</h3>
+            <p>Bypass slow brute-force scans. Our Hierarchical Navigable Small World algorithm finds nearest neighbors in milliseconds.</p>
+        </div>
+        <div class="card">
+            <h3>💾 Zero Cloud Costs</h3>
+            <p>AuraDB serializes your entire vector space into a highly compressed binary file directly onto your hard drive using Bincode.</p>
+        </div>
+        <div class="card">
+            <h3>🦀 Pure Rust</h3>
+            <p>No garbage collection. Memory safe. Compiles straight into a zero-dependency binary directly inside your application.</p>
+        </div>
+    </section>
+</body>
+</html>
